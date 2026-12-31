@@ -1,0 +1,21 @@
+{
+  "usuarios": [
+    {
+      "nombre": "Administrador",
+      "correo": "admin@tienda.local",
+      "sal": "baa3fd370b755e1c9dc71041fa275080",
+      "clave": "4f8e8a02beec8fa70e1fcb9cf66b83dc98f2a9db4b8fa0fe7e3c17f8b57680d6",
+      "rol": "admin"
+    },
+    {
+      "nombre": "sdfdsf",
+      "correo": "1@gmail.com",
+      "sal": "4a8ebb429f86db2c652da1ac960ea68f",
+      "clave": "4b0fcb94e7e590ad6485870ba5ba3a547a5f35b08cb336b1f6cda15dfaece4b6",
+      "rol": "admin"
+    }
+  ],
+  "productos": [],
+  "pedidos": [],
+  "avisos": []
+}

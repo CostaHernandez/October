@@ -1,0 +1,5 @@
+1. Instale Python 3.
+2. python servidor.py
+3. Abra http://localhost:8000
+Anote la contraseña de administrador que aparece la primera vez.
+Si la pierde: python servidor.py --reiniciar-admin
